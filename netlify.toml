@@ -1,0 +1,15 @@
+# Netlify build for the old Bulbul address (the app now lives at dzigbo.lt/bulbul; this copy shows a
+# notice and is kept until 2027-02-01).
+[build]
+  base = "/"
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Client-side routes (/mentor, /student): serve the app.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
